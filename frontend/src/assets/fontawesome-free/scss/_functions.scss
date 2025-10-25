@@ -1,0 +1,8 @@
+// functions
+// --------------------------
+@use 'sass:string';
+
+// fa-private-content: convenience function used to set private-content property
+@function fa-content($var) {
+    @return string.unquote('"#{ $var }"');
+}
