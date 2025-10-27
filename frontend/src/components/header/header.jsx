@@ -20,12 +20,21 @@ const HeaderContainer = ({ className }) => (
 export const Header = styled(HeaderContainer)`
     display: flex;
     justify-content: space-between;
+    align-items: center; /* Выравниваем элементы по центру */
     position: fixed;
     top: 0;
-    width: 1000px;
+    max-width: 1000px;
+    width: 100%;
     height: 120px;
     padding: 20px 40px;
     box-shadow: 0px -2px 17px #000;
     background-color: #fff;
     z-index: 10;
+
+    @media (max-width: 768px) {
+        padding: 15px 20px; /* Уменьшаем отступы */
+        height: auto; /* Автоматическая высота */
+        flex-direction: column; /* Элементы в колонку */
+        gap: 10px; /* Пространство между элементами */
+    }
 `;

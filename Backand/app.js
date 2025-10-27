@@ -11,18 +11,15 @@ const app = express();
 app.use(cookieParser()); // midlleWare
 app.use(express.json()); // midlleWare
 
-// app.use(express.static("../frontend/dist"));
+app.use(express.static(path.join(__dirname, '../frontend/dist')));
 
 // API маршруты
-app.use("/", routes);
+app.use('/', routes);
 
-// // Используем абсолютный путь к статическим файлам
-// app.use(express.static(path.join(__dirname, "../frontend/dist")));
-
-// // Маршрут для SPA - все остальные запросы направляем на index.html
-// app.use((req, res) => {
-//   res.sendFile(path.join(__dirname, "../frontend/dist/index.html"));
-// });
+// Маршрут для SPA - все остальные запросы направляем на index.html
+app.get('*', (req, res) => {
+  res.sendFile(path.join(__dirname, '../frontend/dist', 'index.html'));
+});
 
 mongoose.connect(process.env.DB_CONNECTION_STRING).then(() => {
   app.listen(port, () => {

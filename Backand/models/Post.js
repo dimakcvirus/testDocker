@@ -10,7 +10,7 @@ const PostSchema = mongoose.Schema(
     },
     image: {
       type: String,
-      required: true,
+      required: false,
       validator: validator.isURL,
       message: "Image should be a valid url",
     },

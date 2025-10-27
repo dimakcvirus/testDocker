@@ -93,11 +93,15 @@ export const Main = styled(MainContainer)`
         flex-wrap: wrap;
         justify-content: center;
         padding: 20px 20px 90px;
+
+        @media (max-width: 768px) {
+            padding: 10px 10px 80px; /* Уменьшаем отступы на мобильных */
+        }
     }
 
     & .no-posts-found {
         text-align: center;
         margin-top: 40px;
-        font-size: 18px;
+        font-size: 1.2rem; /* Используем rem */
     }
 `;

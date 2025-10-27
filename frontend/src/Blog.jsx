@@ -10,7 +10,11 @@ import { ERROR } from './constanst';
 //import { sessions } from './bff/sessions';
 
 const Page = styled.div`
-    padding: 120px 0 20px;
+    padding: 150px 20px 20px; /* Увеличиваем отступ сверху */
+
+    @media (max-width: 768px) {
+        padding-top: 220px; /* Еще больше отступ для мобильных, где хедер в колонку */
+    }
 `;
 const H2 = styled.h2`
     text-align: center;
@@ -20,7 +24,8 @@ const AppColumn = styled.div`
     display: flex;
     flex-direction: column;
     justify-content: space-between;
-    width: 1000px;
+    max-width: 1000px; /* Ограничиваем максимальную ширину */
+    width: 100%; /* Занимаем всю доступную ширину */
     min-height: 100%;
     margin: 0 auto;
     position: relative;
