@@ -39,9 +39,15 @@ const postsCardContainer = ({ className, id, title, imageUrl, publishedAt, comme
 export const PostCard = styled(postsCardContainer)`
     display: flex;
     flex-direction: column;
-    width: 280px;
+    width: 100%;
+    max-width: 280px;
     margin: 20px;
     border: 1px solid #000;
+
+    @media (max-width: 768px) {
+        max-width: 100%;
+        margin: 10px 0;
+    }
 
 & img {
     display: block;

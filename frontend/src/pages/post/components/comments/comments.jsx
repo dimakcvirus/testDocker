@@ -55,7 +55,8 @@ const CommentsContainer = ({ className, comments, postId }) => {
 };
 
 export const Comments = styled(CommentsContainer)`
-    width: 580px;
+    width: 100%;
+    max-width: 580px;
     margin: 0 auto;
     & .new-comment {
         display: flex;

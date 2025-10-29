@@ -57,4 +57,8 @@ const PostContainer = ({ className }) => {
 export const Post = styled(PostContainer)`
     margin: 40px 0px;
     padding: 0px 80px;
+
+    @media (max-width: 768px) {
+        padding: 0 20px;
+    }
 `;

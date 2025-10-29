@@ -13,7 +13,7 @@ const Page = styled.div`
     padding: 150px 20px 20px; /* Увеличиваем отступ сверху */
 
     @media (max-width: 768px) {
-        padding-top: 220px; /* Еще больше отступ для мобильных, где хедер в колонку */
+        padding-top: 20px; /* Убираем отступ для мобильных, где хедер не фиксирован */
     }
 `;
 const H2 = styled.h2`

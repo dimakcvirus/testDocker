@@ -75,4 +75,10 @@ const ControlPanelContainer = ({ className }) => {
     );
 };
 
-export const ControlPanel = styled(ControlPanelContainer)``;
+export const ControlPanel = styled(ControlPanelContainer)`
+    @media (max-width: 768px) {
+        display: flex;
+        justify-content: center;
+        gap: 20px;
+    }
+`;

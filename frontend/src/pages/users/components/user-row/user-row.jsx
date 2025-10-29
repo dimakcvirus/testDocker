@@ -70,6 +70,14 @@ export const UserRow = styled(UserRowContainer)`
         font-size: 16px;
         padding: 0 5px;
     }
+
+    @media (max-width: 768px) {
+        flex-direction: column;
+
+        & > div {
+            margin-bottom: 10px;
+        }
+    }
 `;
 
 UserRow.propTypes = {

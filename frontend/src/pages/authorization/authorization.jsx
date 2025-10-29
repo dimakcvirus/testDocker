@@ -118,6 +118,7 @@ export const Authorization = styled(AuthorizationContainer)`
     & > form {
         display: flex;
         flex-direction: column;
-        width: 260px;
+        width: 100%;
+        max-width: 260px;
     }
 `;

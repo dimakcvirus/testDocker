@@ -36,5 +36,6 @@ export const Header = styled(HeaderContainer)`
         height: auto; /* Автоматическая высота */
         flex-direction: column; /* Элементы в колонку */
         gap: 10px; /* Пространство между элементами */
+        position: static; /* Убираем фиксированное позиционирование */
     }
 `;

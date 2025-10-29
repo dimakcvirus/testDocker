@@ -44,10 +44,18 @@ export const Footer = styled(FooterConteiner)`
     display: flex;
     justify-content: space-between;
     align-items: center;
-    width: 1000px;
+    width: 100%;
+    max-width: 1000px;
     height: 120px;
     padding: 20px 40px;
     font-weight: bold;
     background-color: rgb(255, 255, 255);
     box-shadow: rgb(0, 0, 0) 0px 2px 17px;
+
+    @media (max-width: 768px) {
+        flex-direction: column;
+        height: auto;
+        gap: 10px;
+        text-align: center;
+    }
 `;

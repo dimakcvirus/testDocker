@@ -9,6 +9,7 @@ export const TableRow = styled(TableRowContainer)`
     display: flex;
     align-items: center;
     border: ${({ border }) => (border ? '1px solid #000;' : 'none')};
+    flex-wrap: wrap;
 
     & > div {
         display: flex;
@@ -16,13 +17,16 @@ export const TableRow = styled(TableRowContainer)`
     }
 
     & .login-column {
-        width: 172px;
+        flex-basis: 150px;
+        flex-grow: 1;
     }
     & .registered-at-column {
-        width: 213px;
+        flex-basis: 150px;
+        flex-grow: 1;
     }
     & .role-column {
-        width: auto;
+        flex-basis: 150px;
+        flex-grow: 1;
     }
 `;
 

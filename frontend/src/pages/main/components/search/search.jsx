@@ -19,7 +19,8 @@ const SearchContainer = ({ className, searchPhrase, onChange, onSearchClick }) =
 export const Search = styled(SearchContainer)`
     display: flex;
     position: relative;
-    width: 340px;
+    width: 100%;
+    max-width: 340px;
     height: 40px;
     margin: 40px auto 20px;
 

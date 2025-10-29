@@ -86,11 +86,16 @@ export const Users = styled(UsersContainer)`
     display: flex;
     align-items: center;
     flex-direction: column;
-    width: 570px;
+    width: 100%;
+    max-width: 570px;
     margin: 0 auto;
     font-size: 18px;
     & .table-header {
         display: flex;
         justify-content: space-between;
+    }
+
+    @media (max-width: 768px) {
+        font-size: 16px;
     }
 `;

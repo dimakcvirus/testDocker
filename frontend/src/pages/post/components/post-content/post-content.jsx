@@ -41,6 +41,14 @@ export const PostContent = styled(PostContentContainer)`
         fonst-size: 18px;
         white-space: pre-line;
     }
+
+    @media (max-width: 768px) {
+        & img {
+            float: none;
+            width: 100%;
+            margin: 0 0 10px 0;
+        }
+    }
 `;
 
 PostContent.propTypes = {
